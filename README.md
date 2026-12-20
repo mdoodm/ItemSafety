@@ -158,4 +158,4 @@ dotnet build ItemSafety.csproj -c Release -p:GamePath="C:\path\to\Schedule I"
 
 ## Credits
 
-By [mdoodm](https://github.com/mdoodm), with AI assistance. Released under the [MIT licence](LICENSE). Not affiliated with TVGS.
+By [mdoodm](https://github.com/mdoodm), with AI assistance. Copyright (c) 2026 mdoodm. Released under the [GPL-3.0-or-later](LICENSE) licence. Not affiliated with TVGS.
