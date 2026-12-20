@@ -10,7 +10,7 @@ namespace ItemSafety;
 // Only the host (or a solo player) needs it. Every fix checks InstanceFinder.IsServer.
 public class Core : MelonMod
 {
-    public const string Version = "0.1.0";
+    public const string Version = "0.1.1";
 
     public override void OnInitializeMelon()
     {

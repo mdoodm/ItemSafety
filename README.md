@@ -61,7 +61,7 @@ You need **Schedule I 0.4.7** (the default Steam branch) and **MelonLoader v0.7.
 1. **Back up your saves.**
 2. Install <a href="https://github.com/LavaGang/MelonLoader/releases/latest"><b>MelonLoader v0.7.3</b></a> or later into the game folder.
 3. Put `ItemSafety_Il2cpp.dll` in `Schedule I\Mods\`.
-4. Launch the game. The log shows `ItemSafety 0.1.0 is an ALPHA test build` when it has loaded.
+4. Launch the game. The log shows `ItemSafety 0.1.1 is an ALPHA test build` when it has loaded.
 
 Check your download against the SHA-256 on the release page:
 
@@ -126,7 +126,7 @@ This is what the alpha is for. If items still go missing, you can trace exactly 
 | Cauldron slot logging with a joined player | Not tested yet |
 | Safe pickup, safe delivery | Not tested in game yet (hasn't come up in play) |
 
-Not in a release yet: the results above are from the code on `main`. In the `v0.1.0-alpha` download the cauldron quality fix and slot log never run (see the changelog).
+These results are for `v0.1.1-alpha`. In the older `v0.1.0-alpha` download the cauldron quality fix and slot log never run, so update to 0.1.1 (see the changelog).
 
 ## Not done yet
 

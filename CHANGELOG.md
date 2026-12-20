@@ -2,7 +2,7 @@
 
 For **Schedule I 0.4.7** (Il2Cpp build), MelonLoader v0.7.3 or later. Only the host needs the mod.
 
-## Unreleased
+## 0.1.1 (alpha)
 
 Still alpha. Back up your saves before using it.
 
@@ -11,6 +11,7 @@ Still alpha. Back up your saves before using it.
 
 ### Changed
 - At startup the log lists every patched method (`Patched N methods: …`), so you can see that every fix attached.
+- **License changed from MIT to GPL-3.0-or-later.** 0.1.0 stays under MIT.
 
 ### Notes
 - The dangerous cauldron case is Standard (default-quality) base in the output with better leaves in the slots. The game's own check assumes the new batch is Standard, so it starts the cook, then deletes the batch at the end because it can't stack. When the output holds a better quality than the default, the game already refuses the cook.
